@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
       - name: petapp
-        image: ankit1111/python-backedn:latest
+        image: ankit1111/python-backedn:v1
         #image: ankit1111/petapp:cb830132089657f688406ebd70f4cc290a00b8be
  # You can specify a different version if needed
         ports:
